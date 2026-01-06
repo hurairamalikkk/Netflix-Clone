@@ -1,0 +1,357 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    font-family: "Montserrat", sans-serif;
+}
+
+body {
+    background-color: black;
+}
+
+nav {
+    height: 40px;
+    padding: 40px 0px;
+    width: 80%;
+    margin: auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    position: absolute;
+    top: 0;
+    z-index: 10;
+    left: 10%;
+}
+
+nav span img {
+
+    height: 40px;
+}
+
+nav span button {
+    background-color: red;
+    font-size: 14px;
+    line-height: 14px;
+    font-weight: 500;
+    color: white;
+    padding: 10px 10px;
+    border-radius: 3px;
+    border: none;
+}
+
+.hero::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.726);
+    /* adjust darkness here */
+    z-index: 1;
+}
+
+.hero {
+    height: 100vh;
+    background-image: url(assets/images/bg.jpg);
+    background-position: center center;
+    background-size: cover;
+    background-repeat: no-repeat;
+    position: relative;
+    color: white;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+}
+
+.hero>* {
+    position: relative;
+    z-index: 2;
+}
+
+.hero::after {
+    content: "";
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    height: 120px;
+
+    /* Curve shape */
+    background: radial-gradient(180% 160% at 50% 0%,
+            transparent 60%,
+            rgb(237, 7, 7) 61%);
+
+    z-index: 3;
+}
+
+
+.hero h1 {
+    font-size: 54px;
+    line-height: 70px;
+    font-weight: 900;
+    text-align: center;
+}
+
+.hero h4 {
+    font-size: 24px;
+    line-height: 40px;
+    font-weight: 700;
+    text-align: center;
+}
+
+.hero p {
+    font-size: 18px;
+    line-height: 40px;
+    font-weight: 500;
+    text-align: center;
+}
+
+.netflix-form {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    max-width: 700px;
+}
+
+/* Email field */
+.netflix-form input {
+    flex: 1;
+    height: 64px;
+    padding: 0 60px;
+    font-size: 18px;
+    color: #fff;
+    background: rgba(0, 0, 0, 0);
+    border: 1px solid rgba(255, 255, 255, 0.4);
+    border-radius: 4px;
+    outline: none;
+}
+
+.netflix-form input::placeholder {
+    color: rgba(255, 255, 255, 0.7);
+}
+
+.netflix-form input:focus {
+    border-color: #fff;
+}
+
+/* Button */
+.netflix-form button {
+    height: 64px;
+    padding: 0 28px;
+    font-size: 22px;
+    font-weight: 600;
+    color: #fff;
+    background: #e50914;
+    /* Netflix red */
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    transition: background 0.3s ease;
+}
+
+.netflix-form button:hover {
+    background: #f6121d;
+}
+
+/* Arrow */
+.netflix-form .arrow {
+    font-size: 26px;
+    line-height: 1;
+}
+
+/* trending section css */
+
+.netflix-row {
+  padding: 40px;
+  background: black;
+  color: white;
+}
+
+.netflix-row h3 {
+  font-size: 24px;
+  margin-bottom: 20px;
+}
+
+.slider-wrapper {
+  position: relative;
+}
+
+.slider {
+  display: flex;
+  gap: 20px;
+  overflow-x: hidden;
+  scroll-behavior: smooth;
+}
+
+.slide {
+  position: relative;
+  min-width: 200px;
+  height: 300px;
+  flex-shrink: 0;
+}
+
+.slide img {
+  width: 100%;
+  height: 100%;
+  border-radius: 12px;
+  object-fit: cover;
+}
+
+/* Big Ranking Number */
+.rank {
+  position: absolute;
+  left: -35px;
+  bottom: 20px;
+  font-size: 120px;
+  font-weight: 800;
+  color: black;
+  -webkit-text-stroke: 2px white;
+  z-index: 2;
+}
+
+/* Hover zoom */
+.slide:hover {
+  transform: scale(1.08);
+  transition: 0.3s ease;
+  z-index: 5;
+}
+
+/* Navigation Buttons */
+.nav-btn {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  background: rgba(0,0,0,0.6);
+  color: white;
+  border: none;
+  font-size: 30px;
+  width: 50px;
+  height: 80px;
+  cursor: pointer;
+  z-index: 10;
+}
+
+.nav-btn.left {
+  left: -10px;
+}
+
+.nav-btn.right {
+  right: -10px;
+}
+
+.nav-btn:hover {
+  background: rgba(255,255,255,0.2);
+}
+
+
+
+
+
+
+
+.thirdsection{
+    padding: 40px 0px;
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+    width: 80%;
+    margin: auto;
+
+}
+.thirdsection h4{
+    color: white;
+    font-size: 24px;
+    line-height: normal;
+    font-weight: 500;
+}
+.cards{
+
+    display: flex;
+    flex-direction: row;
+    justify-content: space-around;
+    gap: 10px;
+}
+.card{
+    width: 200px;
+    color: white;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-around;
+    padding: 20px;
+    align-items: center;
+    border-radius: 10px;
+    height: 300px;
+    background: linear-gradient(149deg, #192247 0%, #210e17 96.86%);
+    
+}
+.card h5{
+    font-size: 24px;
+    font-weight: 500;
+}
+.card p{
+    font-size: 16px;
+}
+.card span {
+    width: 100%;
+    display: flex;
+    justify-content: flex-end;
+    align-items: flex-end;
+    padding-top: 10px;
+}
+
+
+
+footer {
+    width: 80%;
+    margin: auto;
+    height: 100vh;
+    color: #ffffffb3;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 40px;
+
+
+}
+
+footer .container {
+    display: flex;
+    justify-content: space-between;
+    align-items: start;
+}
+
+footer .container .box {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+footer .container .box a {
+    font-size: 14px;
+    line-height: 21px;
+    text-decoration: underline;
+    font-weight: 400;
+    padding: 5px 0px;
+    color: #ffffffb3;
+}
+
+footer button {
+    width: 10%;
+    font-size: 16px;
+    line-height: 20px;
+    color: #ffffffb3;
+    font-weight: 400;
+    padding: 6px 20px;
+    background-color: rgba(0, 0, 0, 0);
+    border: 1px solid #ffffffb3;
+    border-radius: 5px;
+}
+footer button:hover {
+    background-color: white;
+    color: black;
+    border: 1px solid #ffffffb3;
+}
